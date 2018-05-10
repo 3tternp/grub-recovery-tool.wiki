@@ -1,0 +1,2 @@
+Welcome to the grub-recovery-tool wiki!
+This is a simple Bash shell script which automatically generate and recover the hidden grub loader. After installing the new OS in dual boot system and you want to recover the second OS in your system without installing new OS in it. You have to make your device bootable with Ubuntu or Kali Linux such that this script works properly 
